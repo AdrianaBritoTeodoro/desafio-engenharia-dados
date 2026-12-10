@@ -1,0 +1,36 @@
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Dados de origem
+*.csv
+data/
+
+# Logs
+logs/
+*.log
+
+# Evidências e documentos
+docs/
+*.pdf
+*.docx
+
+# Configurações locais
+.vscode/
+.DS_Store
+Thumbs.db
